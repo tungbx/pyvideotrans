@@ -1,6 +1,3 @@
-# 测试 CUDA 可用性
-# 找到一个 h264 编码的mp4视频，重命名为 raw.mp4，然后复制到和当前脚本同目录下，然后执行测试
-
 import json
 import subprocess
 import torch
